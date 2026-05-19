@@ -1,0 +1,85 @@
+.addRAM {
+  background-color: black;
+  color: white;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 2px solid white;
+  transition: 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ transform: translate(-19px, -255px);
+}
+
+body{
+  background-color: black;
+  margin: 0;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.bi-memory {
+  font-size: 80px;
+  color: white;
+ 
+}
+
+.addRAM:hover{
+  width: 180px;
+  height: 180px;
+  background-color: rgba(128, 128, 128, 0.493);
+  cursor: pointer;
+}
+
+.number{
+  display: flex;
+  transform: translate(-19px,-541px);
+  font-size: 45px;
+  position: absolute ;
+}
+
+
+.addGPU {
+  background-color: black;
+  color: white;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 2px solid white;
+  transition: 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ transform: translate(-800px, -255px);
+ position: absolute;
+}
+
+.addGPU:hover{
+  width: 180px;
+  height: 180px;
+  background-color: rgba(128, 128, 128, 0.493);
+  cursor: pointer;
+}
+
+.bi-gpu-card,bi-cpu {
+  font-size: 80px;
+}
+
+.number2{
+  display: flex;
+  transform: translate(-790px,-524px);
+  font-size: 45px;
+  position: absolute ;
+}
+
+.container2{
+  display: flex;
+  font-size: 45px;
+  position: absolute;
+  transform: translate(-800px,-524px);
+}
